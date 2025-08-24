@@ -1,0 +1,21 @@
+{
+  "name": "kandilli-api",
+  "version": "1.0.0",
+  "description": "Kandilli Rasathanesi deprem verilerini çeken API",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "cors": "^2.8.5",
+    "cheerio": "1.0.0-rc.12",
+    "node-fetch": "^3.3.0",
+    "iconv-lite": "^0.6.3"
+  },
+  "keywords": ["earthquake", "kandilli", "api", "turkey"],
+  "author": "",
+  "license": "MIT"
+}
